@@ -1,1 +1,1 @@
-Welcome to the git4win wiki!
+Welcome to the Git4Win wiki!
