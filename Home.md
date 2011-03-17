@@ -1,4 +1,4 @@
-Welcome to the Git4Win wiki!
+Welcome to the GitForce wiki!
 
-* Link to documentation: [[http://gdevic.github.com/git4win/]]
+* Link to documentation: [[http://gdevic.github.com/GitForce/]]
 
